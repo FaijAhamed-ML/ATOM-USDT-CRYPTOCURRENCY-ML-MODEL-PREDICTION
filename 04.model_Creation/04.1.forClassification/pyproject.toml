@@ -1,0 +1,17 @@
+[project]
+name = "04-1-forclassification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Faij Ahamed", email = "ilamkavifaijahmed@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+04-1-forclassification = "04_1_forclassification:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
