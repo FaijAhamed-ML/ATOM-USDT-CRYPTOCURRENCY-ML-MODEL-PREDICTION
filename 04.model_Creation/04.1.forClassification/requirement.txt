@@ -3,6 +3,6 @@ numpy
 scikit-learn
 fastapi
 uvicorn
-guicorn==19.9.0
+gunicorn==19.9.0
 uvloop
 httptools
