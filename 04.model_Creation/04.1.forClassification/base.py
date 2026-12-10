@@ -1,7 +1,8 @@
 from pydantic import BaseModel
 
 class BaseSchema(BaseModel):
-    last_price : float
+    # Remove the same 3 dropped feature fields here so BaseSchema has 39 fields
+    last_return: float
     return_3d: float
     returnvola_3d: float
     return_7d: float
@@ -36,10 +37,10 @@ class BaseSchema(BaseModel):
     vol_ratio_30: float
     log_vol_change: float
     ret_lag1: float
-    ret_lag2:float
+    ret_lag2: float
     ret_lag3: float
     dow_sin: float
     dow_cos: float
     month_sin: float
     month_cos: float
-    is_weekend: bool
+    is_weekend: int
