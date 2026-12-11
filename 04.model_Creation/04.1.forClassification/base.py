@@ -1,7 +1,6 @@
 from pydantic import BaseModel
 
 class BaseSchema(BaseModel):
-    # Remove the same 3 dropped feature fields here so BaseSchema has 39 fields
     last_return: float
     return_3d: float
     returnvola_3d: float
